@@ -1,0 +1,322 @@
+
+body{
+    background:#e6e6e6;
+    font-family:Arial,sans-serif;
+    padding-top: 110px;
+}
+
+.top-bar{
+    background:#003366;
+    color:white;
+    text-align:center;
+    padding:20px;
+    font-size:18px;
+    font-weight:bold;
+    position: fixed;
+    top:0;
+    left:0;
+    width:100%;
+    z-index: 1000;
+}
+
+.custom-navbar{
+    background:#0056b3;
+    position: fixed;
+    top:65px;
+    left:0;
+    width:100%;
+    z-index: 999;
+    padding: 0;
+}
+
+.clg-logo{
+    background-color: rgb(223, 222, 227);
+    height: 30%;
+    width: 50%;
+    
+}
+
+.navbar-brand{
+    padding: 0;
+
+}
+.nav-link{
+    color:white !important;
+}
+
+.nav-link:hover{
+    color:#ffd700 !important;
+}
+
+.main-box{
+    width:80%;
+    margin:35px auto;
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 0 15px rgba(0,0,0,0.2);
+}
+
+.main-box h2{
+    color:#003366;
+    margin-bottom:30px;
+}
+
+.gallery{
+    display:flex;
+    justify-content:center;
+    gap:25px;
+    flex-wrap:wrap;
+}
+
+.gallery img{
+    width:350px;
+    height:230px;
+    object-fit:cover;
+    border-radius:15px;
+    box-shadow:0 0 10px gray;
+}
+
+.apply-section{
+    margin-top:35px;
+}
+
+.apply-img{
+    width:100%;
+    height:500px;
+    object-fit:cover;
+}
+
+.apply-content{
+    background:#10254a;
+    color:white;
+    padding:80px 50px;
+    height:500px;
+}
+
+.apply-content h1{
+    font-weight:bold;
+    margin-bottom:15px;
+}
+
+.apply-content h4{
+    color:#5fd35f;
+    margin-bottom:25px;
+}
+
+.apply-content p{
+    font-size:18px;
+    line-height:1.8;
+}
+
+
+.carousel-img{
+    transition: transform 0.5ms;
+    height:500px;
+    object-fit:cover;
+    margin-bottom: 60px;
+}
+
+/* ================= ABOUT PAGE ================= */
+
+.about-banner{
+    position:relative;
+}
+
+.about-banner img{
+    width:100%;
+    height:450px;
+    object-fit:cover;
+}
+
+.banner-overlay{
+    position:absolute;
+    bottom:40px;
+    left:80px;
+    color:white;
+}
+
+.banner-overlay h1{
+    font-size:60px;
+    font-weight:bold;
+}
+
+.breadcrumb-box{
+    padding:30px 80px;
+    font-size:20px;
+    background:white;
+}
+
+.breadcrumb-box span{
+    color:green;
+    text-align: left;
+    padding-left:10px;
+}
+
+.about-content{
+    font-size:20px ;
+    width:100%;
+    margin:auto;
+    display:flex;
+    gap:60px;
+    padding:50px 0;
+    background:white;
+}
+
+.left-panel{
+    width:30%;
+}
+
+.left-panel h2{
+    font-size:42px;
+    color:#002b5c;
+}
+
+.green-line{
+    width:220px;
+    height:5px;
+    background:#2db34a;
+    margin-top:15px;
+}
+
+.right-panel{
+    width:70%;
+}
+
+.right-panel h3{
+    color:#123f80;
+    font-size:38px;
+    margin-bottom:20px;
+}
+
+.right-panel p,
+.right-panel li{
+    font-size:24px;
+    line-height:1.8;
+}
+
+.right-panel ul{
+    padding-left:25px;
+}
+/* Department Pages */
+
+.department-page{
+    max-width:1000px;
+    margin:40px auto;
+    background:transparent; /* white box hata diya */
+    padding:30px;
+    border-radius:0;
+    box-shadow:none;
+}
+
+.department-page h1{
+    text-align:center;
+    color:#003366;
+    margin-bottom:20px;
+}
+
+.department-page img{
+    display:block;
+    width:350px;
+    height:250px;
+    object-fit:cover;
+    margin:20px auto;
+}
+
+.department-page p{
+    font-size:18px;
+    line-height:1.8;
+    text-align:justify;
+}
+
+
+/* Contact Section */
+body{
+    background-color:#f5f5f5;
+}
+
+/* Contact Section */
+.contacts{
+    height: 100%;
+    width: 100%;
+    margin-top: 20px;
+}
+
+.contact-box{
+    background:white;
+    padding:40px;
+    border-radius:12px;
+    box-shadow:0 4px 15px rgba(0,0,0,0.1);
+}
+
+.contact-box h1{
+    color:#00060b;
+    font-weight:bold;
+}
+
+.contact-box h4{
+    color: rgb(79, 77, 77);
+    font-weight: 300;
+    text-align: center;
+}
+
+.contact-info p{
+    font-size:18px;
+}
+
+.form-control{
+    border-radius:8px;
+}
+
+.form-control:focus{
+    border-color:#0d6efd;
+    box-shadow:0 0 8px rgba(13,110,253,0.3);
+}
+
+.btn-primary{
+    padding:10px 25px;
+    border-radius:8px;
+}
+.footer{
+    background:black;
+    color:#fff;
+    padding:50px 0 20px;
+    width: 100%;
+
+}
+
+.footer h4{
+    color:#fff;
+    margin-bottom:20px;
+    border-bottom:2px solid #32cd32;
+    padding-bottom:10px;
+}
+
+.footer ul{
+    list-style:none;
+    padding:0;
+}
+
+.footer ul li{
+    margin-bottom:10px;
+}
+
+.footer ul li a{
+    color:#ccc;
+    text-decoration:none;
+}
+
+.footer ul li a:hover{
+    color:#32cd32;
+}
+
+.footer-logo{
+    width:180px;
+    background:white;
+    padding:10px;
+    border-radius:5px;
+}
+
+.footer hr{
+    border-color:#32cd32;
+}
